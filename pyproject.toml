@@ -1,0 +1,14 @@
+[project]
+name = "ragchecks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13.6"
+dependencies = [
+    "faiss-cpu>=1.12.0",
+    "numpy>=2.3.4",
+    "ollama>=0.6.0",
+    "pymupdf>=1.26.5",
+    "sentence-transformers>=5.1.2",
+    "streamlit>=1.51.0",
+]
