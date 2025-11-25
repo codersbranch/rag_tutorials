@@ -34,8 +34,8 @@ Follow these steps to run the application:
 ## 1️⃣ Clone the Repository
 
 ``` bash
-git clone <your-repo-link>
-cd <project-folder>
+git clone <repo-link>
+cd rag_tutorials
 ```
 
 ------------------------------------------------------------------------
